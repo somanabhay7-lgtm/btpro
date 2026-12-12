@@ -1,0 +1,17 @@
+# Secrets - KADHI GitHub var push karu naka
+.streamlit/secrets.toml
+
+# Local paper trading state / trades (laptop var asatat)
+paper_state*.json
+paper_trades*.csv
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated outputs
+*.pdf
+backtest_trades.csv
